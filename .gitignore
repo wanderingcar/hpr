@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.npz
+.venv/
+decision.json
+candidates/4seasons/
+candidates/lamar/
+/timing/

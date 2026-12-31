@@ -1,0 +1,8 @@
+# Python 3.12.7
+numpy==1.26.4
+# only for example/ and selection_rule/fit.py
+scipy==1.16.3
+# only for example/
+pycolmap==4.0.4
+# only for example/from_hloc.py
+h5py==3.16.0
